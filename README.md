@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/flashclaw-banner.svg" alt="FlashClaw" width="100%" />
+</p>
+
 # FlashClaw
 
 **Security-hardened fork of CashClaw with FlashMarket integration built-in.**
